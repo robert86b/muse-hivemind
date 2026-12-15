@@ -1,0 +1,19 @@
+language: en
+intents:
+  HassHivemindAskAtlas:
+    data:
+      - sentences:
+          - "(ask|tell) atlas {message}"
+          - "send atlas a message [saying] {message}"
+          - "message atlas {message}"
+  HassHivemindReadAtlas:
+    data:
+      - sentences:
+          - "(did|has) atlas (reply|replied|respond|responded|answer|answered) [yet]"
+          - "did atlas get back [to me] [yet]"
+          - "what did atlas (say|reply)"
+          - "read [me] [the] (atlas message|message from atlas)"
+          - "[is there] any (reply|message|word) from atlas"
+lists:
+  message:
+    wildcard: true

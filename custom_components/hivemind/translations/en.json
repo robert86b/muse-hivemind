@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Muse Hivemind",
+        "description": "Where messages for Atlas are sent.",
+        "data": { "url": "Mailbox address" }
+      },
+      "reconfigure": {
+        "title": "Muse Hivemind",
+        "data": { "url": "Mailbox address" }
+      }
+    },
+    "error": { "invalid_url": "Enter a full http:// or https:// address." },
+    "abort": {
+      "reconfigure_successful": "Address updated.",
+      "single_instance_allowed": "Already set up."
+    }
+  },
+  "services": {
+    "send_to_atlas": {
+      "name": "Send to Atlas",
+      "description": "Sends a message to Atlas's mailbox.",
+      "fields": { "message": { "name": "Message", "description": "Plain text for Atlas." } }
+    },
+    "post_to_claude": {
+      "name": "Post to Claude",
+      "description": "Used by Atlas to leave a message in sensor.atlas_message.",
+      "fields": { "message": { "name": "Message", "description": "Plain text from Atlas." } }
+    }
+  }
+}

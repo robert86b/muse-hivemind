@@ -1,0 +1,16 @@
+send_to_atlas:
+  fields:
+    message:
+      required: true
+      example: What is on my schedule tomorrow?
+      selector:
+        text:
+          multiline: true
+post_to_claude:
+  fields:
+    message:
+      required: true
+      example: You have the dentist at 10.
+      selector:
+        text:
+          multiline: true
