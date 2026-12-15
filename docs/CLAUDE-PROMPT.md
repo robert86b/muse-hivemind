@@ -10,9 +10,15 @@ This agent (the `claude_ha` integration) has **no instructions field**. The
 app's `custom_instructions` option only reaches its web console. The one thing
 you can add is remembered facts.
 
-In **Settings > Developer tools > Actions** (may be labelled **Tools**), run
+In **Developer tools > Actions**, run
 `claude_ha.remember` twice, with **Household** switched on so voice speakers see
-them:
+them. If Developer tools is not in the sidebar — on some HA versions and
+profiles the sidebar item and the Profile "Advanced mode" toggle are not
+visible — open the direct URL `<your-ha>/developer-tools/action` instead,
+which works regardless. In the Actions tab, switch to **YAML mode**,
+select-all and replace the template with the block below, then choose
+**Perform action**; a response showing an `id` and `household: true` confirms
+the fact was stored.
 
 ```yaml
 action: claude_ha.remember
